@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Каталог | Білім жолы</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header id="site-header"></header>
+  <main class="container wide">
+    <h2>Гранттар мен жеңілдіктер каталогы</h2>
+    <p>Іздеңіз, топ бойынша сүзіңіз немесе баған атауын басып сұрыптаңыз.</p>
+    <div class="filters">
+      <input id="search" type="search" placeholder="Іздеу...">
+      <select id="groupFilter"></select>
+      <select id="typeFilter"></select>
+    </div>
+    <p id="count"></p>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>№</th>
+            <th data-key="name">Атауы</th>
+            <th data-key="group">Топ</th>
+            <th data-key="type">Түрі</th>
+            <th data-key="who">Кімге арналған</th>
+            <th data-key="detail">Көлемі / шарты</th>
+            <th data-key="where">Қайда өтініш беру</th>
+            <th>Дереккөз</th>
+          </tr>
+        </thead>
+        <tbody id="tbody"></tbody>
+      </table>
+    </div>
+
+    <section class="sources">
+      <h3>Дереккөздер</h3>
+      <p>Деректер ашық дереккөздерден жиналды. Нақты талаптарды университеттің қабылдау комиссиясынан және ресми құжаттардан тексеріңіз.</p>
+      <ol>
+        <li id="src1"><a href="https://finratings.kz/news/14972-komu-budet-proshche-poluchit-grant-v-2026-godu/" target="_blank" rel="noopener">Finratings.kz, 24.06.2026: «Кому будет проще получить грант в 2026 году»</a></li>
+        <li id="src2"><a href="https://univision.kz/granty/granty-2025/1208-kvoty-i-neobhodimye-podtverzhdayushchie-dokumenty-dlya-podachi-zayavleniya-na-postuplenie.html" target="_blank" rel="noopener">Univision.kz: «Квоты и необходимые подтверждающие документы» (2025 жылғы квоталар)</a></li>
+        <li id="src3"><a href="https://www.inform.kz/ru/bolee-dvuh-tisyach-kandasov-postupili-vvuzi-kazahstana-pokvote-902fa7c0" target="_blank" rel="noopener">Kazinform, 2026: қандастарға арналған 4% квота</a></li>
+        <li id="src4"><a href="https://www.inbusiness.kz/ru/last/26-2-tys-lgotnikov-poluchili-besplatnye-mesta-v-vuzah-kazahstana-v-novom-uchebnom-godu" target="_blank" rel="noopener">Inbusiness.kz, 14.05.2026: «26,2 тыс. льготников получили бесплатные места в вузах»</a></li>
+        <li id="src5"><a href="https://digitalbusiness.kz/2026-03-13/stipendii-studentov-v-kazahstane-v-2026-godu-skolko-poluchayut-i-komu-mogut-povisit/" target="_blank" rel="noopener">Digitalbusiness.kz, 13.03.2026: «Стипендии студентов в Казахстане в 2026 году»</a></li>
+        <li id="src6"><a href="https://www.inform.kz/ru/kazahstanskie-abiturienti-nachali-podavat-zayavki-na-granti-50f37ce0" target="_blank" rel="noopener">Kazinform, 2026: 2026–2027 оқу жылындағы гранттар саны</a></li>
+        <li id="src7"><a href="https://bank.kz/wikibank/kredity/kredit-na-obrazovanie-gde-vzyat-i-na-kakih-usloviyah/" target="_blank" rel="noopener">Bank.kz: «Кредит на образование: где взять и на каких условиях»</a></li>
+        <li id="src8"><a href="https://www.nur.kz/nurfin/banks/1942537-kak-vzyat-kredit-s-otsrochkoy-pogasheniya-osnovnogo-dolga-na-oplatu-obucheniya-v-kazahstanskom-vuze/" target="_blank" rel="noopener">Nur.kz: «Как взять кредит с отсрочкой погашения основного долга»</a></li>
+        <li id="src9"><a href="https://kz24.news/news/nauka/uchaschiesya-kolledzhey-i-magistratury-mogut-pretendovat-na-kredit-s-gosgarantiey.html" target="_blank" rel="noopener">Kz24.news, 30.10.2026: Қаржы орталығының кепілдігімен берілетін кредит</a></li>
+      </ol>
+    </section>
+  </main>
+  <footer id="site-footer"></footer>
+  <script src="main.js"></script>
+  <script src="table.js"></script>
+</body>
+</html>
