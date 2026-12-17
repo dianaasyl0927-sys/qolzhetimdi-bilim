@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Медиа | Білім жолы</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="media.css">
+</head>
+<body>
+  <header id="site-header"></header>
+  <main class="container wide">
+    <h2>Медиа</h2>
+
+    <h3>AI арқылы жасалған суреттер</h3>
+    <p>Суреттер жасанды интеллект құралымен тақырыпқа сай генерацияланды.</p>
+    <div class="gallery">
+      <figure><img src="ai1.jpg" alt="Университетке бара жатқан студенттер"><figcaption>Білімге бастар жол</figcaption></figure>
+      <figure><img src="ai2.jpg" alt="Инклюзивті университет кампусы"><figcaption>Инклюзивті орта</figcaption></figure>
+      <figure><img src="ai3.jpg" alt="Ауыл мектебінің түлегі"><figcaption>Ауыл жастарының мүмкіндігі</figcaption></figure>
+    </div>
+
+    <h3>AI-анимация (бейне)</h3>
+    <p>Бейнелер жасанды интеллектпен жасалған суреттерді жандандыру арқылы дайындалды. Клипті таңдаңыз немесе кезекпен көріңіз.</p>
+    <div class="media-box">
+      <video id="player" controls preload="metadata" playsinline>
+        <source src="clip1.mp4" type="video/mp4">
+        Браузеріңіз бейнені қолдамайды.
+      </video>
+      <div class="playlist">
+        <button class="active" data-src="clip1.mp4">1-клип</button>
+        <button data-src="clip2.mp4">2-клип</button>
+        <button data-src="clip3.mp4">3-клип</button>
+      </div>
+    </div>
+
+    <h3>AI-музыка</h3>
+    <p>Фондық музыка жасанды интеллектпен жасалған. Оны өзіңіз басқарасыз.</p>
+    <div class="media-box">
+      <audio controls preload="none">
+        <source src="music.mp3" type="audio/mpeg">
+        Браузеріңіз аудионы қолдамайды.
+      </audio>
+    </div>
+
+    <p class="media-note">Қолданылған AI құралдары: суреттер — Gemini, анимация — Dreamina, музыка — Gemini (Lyria).</p>
+  </main>
+  <footer id="site-footer"></footer>
+  <script src="main.js"></script>
+  <script src="media.js"></script>
+</body>
+</html>
