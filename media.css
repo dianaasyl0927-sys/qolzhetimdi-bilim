@@ -1,16 +1,13 @@
 h3 { margin: 26px 0 8px; color: var(--main); }
-.gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px; margin-top: 14px; }
-.gallery figure { background: #fff; border-radius: 10px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,.08); }
+
+.gallery, .video-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; margin-top: 14px; }
+.gallery figure, .video-grid figure { background: #fff; border-radius: 10px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,.08); }
 .gallery img { width: 100%; height: 220px; object-fit: cover; display: block; }
-.gallery figcaption { padding: 10px 14px; font-weight: 600; }
+.video-grid video { width: 100%; display: block; background: #000; }
+figcaption { padding: 10px 14px; font-weight: 600; }
 .ph { height: 220px; display: flex; align-items: center; justify-content: center; background: #e8eef5; color: #667; }
 
 .media-box { background: #fff; border-radius: 10px; padding: 14px; box-shadow: 0 2px 8px rgba(0,0,0,.08); margin-top: 12px; }
-.media-box video { width: 100%; max-height: 480px; border-radius: 8px; background: #000; display: block; }
 .media-box audio { width: 100%; }
-
-.playlist { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
-.playlist button { padding: 8px 16px; border: 1px solid var(--main); background: #fff; color: var(--main); border-radius: 20px; cursor: pointer; font-size: .95rem; }
-.playlist button.active { background: var(--main); color: #fff; }
 
 .media-note { margin-top: 22px; color: #555; font-size: .9rem; }
