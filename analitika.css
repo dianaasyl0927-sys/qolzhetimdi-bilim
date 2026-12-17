@@ -1,0 +1,24 @@
+.kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 14px; margin: 20px 0; }
+.kpi { background: #fff; border-radius: 10px; padding: 16px; box-shadow: 0 2px 8px rgba(0,0,0,.08); border-top: 4px solid var(--accent); }
+.kpi b { display: block; font-size: 1.8rem; color: var(--main); }
+.kpi span { font-size: .9rem; color: #555; }
+.kpi a, .chart-src a { color: var(--main); font-weight: 600; text-decoration: none; }
+
+.dash { background: #fff; border-radius: 10px; padding: 18px; box-shadow: 0 2px 8px rgba(0,0,0,.08); margin-bottom: 28px; }
+.tabs { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0; }
+.tabs button { padding: 8px 14px; border: 1px solid var(--main); background: #fff; color: var(--main); border-radius: 20px; cursor: pointer; font-size: .95rem; }
+.tabs button.active { background: var(--main); color: #fff; }
+
+.bar-row { display: grid; grid-template-columns: minmax(120px, 230px) 1fr 100px; gap: 10px; align-items: center; margin: 10px 0; }
+.bar-track { background: #e8eef5; border-radius: 6px; height: 22px; overflow: hidden; }
+.bar-fill { background: linear-gradient(90deg, var(--main), #3b7bb8); height: 100%; border-radius: 6px; }
+.bar-value { font-weight: 600; text-align: right; font-size: .9rem; }
+.chart-src { margin-top: 12px; font-size: .9rem; color: #555; }
+
+.analysis h3 { margin-top: 18px; color: var(--main); }
+.analysis p { margin: 8px 0; }
+
+@media (max-width: 600px) {
+  .bar-row { grid-template-columns: 1fr; gap: 4px; }
+  .bar-value { text-align: left; }
+}
