@@ -1,0 +1,16 @@
+h3 { margin-bottom: 10px; color: var(--main); }
+.contact-grid { display: grid; grid-template-columns: 1fr 1.4fr; gap: 20px; margin-top: 20px; }
+.contact-card { background: #fff; border-radius: 10px; padding: 18px; box-shadow: 0 2px 8px rgba(0,0,0,.08); }
+.contact-card p { margin: 8px 0; }
+.contact-card a { color: var(--main); font-weight: 600; }
+
+#fbForm label { display: block; margin: 10px 0; font-weight: 600; font-size: .95rem; }
+#fbForm input, #fbForm select, #fbForm textarea { display: block; width: 100%; margin-top: 4px; padding: 10px 12px; border: 1px solid #b8c4d2; border-radius: 8px; font-size: 1rem; font-family: inherit; background: #fff; }
+#fbForm textarea { resize: vertical; }
+.hp { position: absolute; left: -9999px; }
+#fbForm .btn { margin-top: 6px; }
+.fb-status { margin-top: 10px; font-weight: 600; }
+.fb-status.ok { color: #1a7f37; }
+.fb-status.err { color: #c62828; }
+
+@media (max-width: 800px) { .contact-grid { grid-template-columns: 1fr; } }
