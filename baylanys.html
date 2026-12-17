@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Байланыс | Білім жолы</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="baylanys.css">
+</head>
+<body>
+  <header id="site-header"></header>
+  <main class="container wide">
+    <h2>Байланыс</h2>
+    <p>Сұрағыңыз, ұсынысыңыз немесе пікіріңіз болса, бізге жазыңыз.</p>
+
+    <div class="contact-grid">
+      <section class="contact-card">
+        <h3>Біз байланыстамыз</h3>
+        <p><b>Электрондық пошта:</b> <a href="mailto:kolzetimdibilim@gmail.com">kolzetimdibilim@gmail.com</a></p>
+        <p><b>Instagram:</b> <a href="https://instagram.com/kolzetimdibilim" target="_blank" rel="noopener">@kolzetimdibilim</a></p>
+      </section>
+
+      <section class="contact-card">
+        <h3>Пікір қалдыру</h3>
+        <form id="fbForm">
+          <label>Атыңыз (міндетті емес)
+            <input type="text" name="name" maxlength="60">
+          </label>
+          <label>Электрондық пошта (жауап алғыңыз келсе)
+            <input type="email" name="email" maxlength="80">
+          </label>
+          <label>Хабарлама түрі
+            <select name="type">
+              <option>Пікір</option>
+              <option>Ұсыныс</option>
+              <option>Сұрақ</option>
+              <option>Қате туралы хабарлау</option>
+            </select>
+          </label>
+          <label>Хабарлама
+            <textarea name="message" rows="5" maxlength="1500" placeholder="Пікіріңізді осында жазыңыз..." required></textarea>
+          </label>
+          <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off">
+          <input type="hidden" name="_subject" value="Білім жолы: жаңа пікір">
+          <button type="submit" class="btn">Жіберу</button>
+          <p id="fbStatus" class="fb-status"></p>
+        </form>
+      </section>
+    </div>
+  </main>
+  <footer id="site-footer"></footer>
+  <script src="main.js"></script>
+  <script src="baylanys.js"></script>
+</body>
+</html>
