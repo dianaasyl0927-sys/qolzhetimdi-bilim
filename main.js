@@ -3,7 +3,8 @@ const pages = [
   ["katalog.html", "Каталог"],
   ["analitika.html", "Аналитика"],
   ["ai-komekshi.html", "AI-көмекші"],
-  ["media.html", "Медиа"]
+  ["media.html", "Медиа"],
+  ["baylanys.html", "Байланыс"]
 ];
 
 const current = location.pathname.split("/").pop() || "index.html";
@@ -19,6 +20,7 @@ document.getElementById("site-footer").innerHTML = `
   <p>Авторлар: Молдыбай Диана, Албай Әлижан</p>
   <p>Пән: АКТ</p>
   <p>Нархоз университеті, Цифрлық технологиялар мектебі</p>
+  <p>Байланыс: <a href="mailto:kolzetimdibilim@gmail.com" style="color:#cfd9e6">kolzetimdibilim@gmail.com</a></p>
   <p>© ${new Date().getFullYear()}</p>`;
 
 const btn = document.createElement("button");
