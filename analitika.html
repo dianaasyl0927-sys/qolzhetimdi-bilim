@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Аналитика | Білім жолы</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="katalog.css">
+  <link rel="stylesheet" href="analitika.css">
+</head>
+<body>
+  <header id="site-header"></header>
+  <main class="container wide">
+    <h2>Аналитика және дашборд</h2>
+
+    <div class="kpis">
+      <div class="kpi"><b>26,2 мың</b><span>квота бойынша қабылданған студент (2025/2026) <a href="#src1">[1]</a></span></div>
+      <div class="kpi"><b>89 457</b><span>2026–2027 оқу жылындағы білім беру гранттары <a href="#src5">[5]</a></span></div>
+      <div class="kpi"><b>35%</b><span>ауыл жастарына арналған квота <a href="#src2">[2]</a></span></div>
+      <div class="kpi"><b>52 372 ₸</b><span>бакалавр стипендиясы, айына <a href="#src6">[6]</a></span></div>
+    </div>
+
+    <section class="dash">
+      <h3 id="chartTitle"></h3>
+      <div class="tabs">
+        <button data-key="students">Студент саны</button>
+        <button data-key="quota">Квота үлесі</button>
+        <button data-key="kandas">Қандастар динамикасы</button>
+        <button data-key="stipend">Стипендия</button>
+      </div>
+      <div id="chart"></div>
+      <p id="chartSrc" class="chart-src"></p>
+    </section>
+
+    <section class="analysis">
+      <h3>Сипаттама</h3>
+      <p>Қазақстанда жоғары білімге грант негізінде түсу кезінде әлеуметтік осал топтарға арнайы квоталар қарастырылған: ауыл жастарына 35%, көпбалалы отбасылардан шыққандарға 5%, жетім балаларға 1% және т.б. Квота грант санының белгілі бір үлесін осы топтарға бөліп береді.</p>
+
+      <h3>Талдау</h3>
+      <p>Квота арқылы қабылданғандардың басым бөлігін көпбалалы отбасылардан шыққандар (10,6 мың) мен ауыл жастары (5,2 мың) құрайды: бұл екі топ бірге шамамен 60%. Жетім балалар, мүгедектігі бар адамдар және олардың отбасы мүшелері бірге шамамен 9% ғана. Бұл топтардың квота үлесі аз (1–2%), сондықтан оларға арналған орындар саны да шектеулі.</p>
+      <p>Квота арқылы қабылданғандардың жалпы саны 2024/2025 оқу жылымен салыстырғанда 4,6%-ға азайған. Қандас квотасы бойынша грант иегерлері 2023 жылы 801 адам болса, 2026 жылы 2378 адамға жетті, яғни шамамен 3 есе өскен.</p>
+
+      <h3>Қорытынды</h3>
+      <p>Квота жүйесі әлеуметтік осал топтардың жоғары білімге қолжетімділігін қолдайды, бірақ әр топтың мүмкіндігі әртүрлі. Талапкерге өз тобына сәйкес квотаны, қажетті құжаттарды және мерзімді алдын ала тексеру ұсынылады. Деректер ашық дереккөздерден алынған, сондықтан оларды ресми құжаттармен салыстыру қажет.</p>
+    </section>
+
+    <section class="sources">
+      <h3>Дереккөздер</h3>
+      <ol>
+        <li id="src1"><a href="https://www.inbusiness.kz/ru/last/26-2-tys-lgotnikov-poluchili-besplatnye-mesta-v-vuzah-kazahstana-v-novom-uchebnom-godu" target="_blank" rel="noopener">Inbusiness.kz, 14.05.2026: «26,2 тыс. льготников получили бесплатные места в вузах»</a></li>
+        <li id="src2"><a href="https://finratings.kz/news/14972-komu-budet-proshche-poluchit-grant-v-2026-godu/" target="_blank" rel="noopener">Finratings.kz, 24.06.2026: «Кому будет проще получить грант в 2026 году»</a></li>
+        <li id="src3"><a href="https://univision.kz/granty/granty-2025/1208-kvoty-i-neobhodimye-podtverzhdayushchie-dokumenty-dlya-podachi-zayavleniya-na-postuplenie.html" target="_blank" rel="noopener">Univision.kz: «Квоты и необходимые подтверждающие документы» (2025 жылғы квоталар)</a></li>
+        <li id="src4"><a href="https://www.inform.kz/ru/bolee-dvuh-tisyach-kandasov-postupili-vvuzi-kazahstana-pokvote-902fa7c0" target="_blank" rel="noopener">Kazinform, 2026: қандас квотасы бойынша қабылдау</a></li>
+        <li id="src5"><a href="https://www.inform.kz/ru/kazahstanskie-abiturienti-nachali-podavat-zayavki-na-granti-50f37ce0" target="_blank" rel="noopener">Kazinform, 2026: 2026–2027 оқу жылындағы гранттар саны</a></li>
+        <li id="src6"><a href="https://digitalbusiness.kz/2026-03-13/stipendii-studentov-v-kazahstane-v-2026-godu-skolko-poluchayut-i-komu-mogut-povisit/" target="_blank" rel="noopener">Digitalbusiness.kz, 13.03.2026: «Стипендии студентов в Казахстане в 2026 году»</a></li>
+        <li id="src7"><a href="https://www.lada.kz/kazakhstan-news/161054-kazakhstanskie-studenty-rasskazali-o-zhizni-na-stipendiiu.html" target="_blank" rel="noopener">Lada.kz: «Казахстанские студенты рассказали о жизни на стипендию» (2022 жылғы стипендия)</a></li>
+      </ol>
+    </section>
+  </main>
+  <footer id="site-footer"></footer>
+  <script src="main.js"></script>
+  <script src="analitika.js"></script>
+</body>
+</html>
