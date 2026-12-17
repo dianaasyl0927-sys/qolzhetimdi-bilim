@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI-көмекші | Білім жолы</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="katalog.css">
+  <link rel="stylesheet" href="ai.css">
+</head>
+<body>
+  <header id="site-header"></header>
+  <main class="container wide">
+    <h2>AI-көмекші</h2>
+    <p>Бұл көмекші ақпараттық қолдау көрсетеді және заңгерлік немесе кәсіби кеңесті алмастырмайды. Нақты талаптарды университеттің қабылдау комиссиясынан тексеріңіз.</p>
+
+    <div class="ai-grid">
+      <section class="ai-card">
+        <h3>AI-агент: қай квота маған сәйкес?</h3>
+        <p>Өзіңізге сәйкес келетін жағдайларды белгілеңіз.</p>
+        <div id="agentForm" class="agent-form"></div>
+        <button id="agentBtn" class="btn">Талдау</button>
+        <div id="agentResult" class="agent-result"></div>
+      </section>
+
+      <section class="ai-card">
+        <h3>Чат-бот</h3>
+        <div id="chatBox" class="chat-box"></div>
+        <div id="chips" class="chips"></div>
+        <div class="chat-input">
+          <input id="chatText" type="text" placeholder="Сұрағыңызды жазыңыз...">
+          <button id="chatSend" class="btn">Жіберу</button>
+        </div>
+      </section>
+    </div>
+
+    <p class="ai-note">Деректер дереккөздері <a href="katalog.html">Каталог</a> бетінде көрсетілген.</p>
+  </main>
+  <footer id="site-footer"></footer>
+  <script src="main.js"></script>
+  <script src="ai.js"></script>
+</body>
+</html>
