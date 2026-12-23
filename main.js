@@ -1,6 +1,7 @@
 const pages = [
   ["index.html", "Басты бет"],
   ["katalog.html", "Каталог"],
+  ["qadamdar.html", "Қадамдар"],
   ["analitika.html", "Аналитика"],
   ["ai-komekshi.html", "AI-көмекші"],
   ["media.html", "Медиа"],
@@ -20,6 +21,7 @@ document.getElementById("site-footer").innerHTML = `
   <p>Авторлар: Молдыбай Диана, Албай Әлижан</p>
   <p>Пән: АКТ</p>
   <p>Нархоз университеті, Цифрлық технологиялар мектебі</p>
+  <p>Мамандық: Туризм және қонақжайлылық</p>
   <p>Байланыс: <a href="mailto:kolzetimdibilim@gmail.com" style="color:#cfd9e6">kolzetimdibilim@gmail.com</a></p>
   <p>© ${new Date().getFullYear()}</p>`;
 
