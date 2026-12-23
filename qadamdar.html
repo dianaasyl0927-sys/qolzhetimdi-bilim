@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Түсу қадамдары | Білім жолы</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="katalog.css">
+  <link rel="stylesheet" href="qadamdar.css">
+</head>
+<body>
+  <header id="site-header"></header>
+  <main class="container wide">
+    <h2>Түсу қадамдары</h2>
+    <p>Жоғары оқу орнына грантқа түсудің жалпы жолы. Мерзімдер мен талаптар жыл сайын өзгеруі мүмкін, сондықтан міндетті түрде ресми сайттардан тексеріңіз.</p>
+
+    <div class="steps">
+      <div class="step"><span class="num">1</span><h3>ҰБТ-ға тіркелу</h3><p>Өтінім app.testcenter.kz сайты немесе UTO.kz қосымшасы арқылы беріледі. ҰБТ-да үш міндетті және екі бейіндік пән тапсырылады, ең жоғары балл – 140. Негізгі ҰБТ-ны екі рет тапсыруға болады, ең жақсы нәтиже есептеледі <a href="#src8">[8]</a>.</p></div>
+      <div class="step"><span class="num">2</span><h3>Құжаттарды дайындау</h3><p>Жеке куәлік, ҰБТ сертификаты, білім туралы құжат, фотосурет және қажет болса квотаны растайтын құжаттар <a href="#src1">[1]</a>. Төмендегі чек-листті пайдаланыңыз.</p></div>
+      <div class="step"><span class="num">3</span><h3>Грант конкурсына қатысу</h3><p>Құжаттарды университеттегі қабылдау орталығында немесе egov.kz порталы арқылы онлайн тапсыруға болады <a href="#src5">[5]</a>.</p></div>
+      <div class="step"><span class="num">4</span><h3>Нәтижені күту</h3><p>Грант иегерлерінің тізімін Ғылым және жоғары білім министрлігі жариялайды. 2026 жылы тізім 7 тамызда жарияланды <a href="#src6">[6]</a>.</p></div>
+      <div class="step"><span class="num">5</span><h3>Грант алынбаса</h3><p>Тамыздағы ҰБТ-ға қатысуға, университеттің өз гранттарын немесе білім беру кредитін қарауға болады. «Каталог» бетінде бәрі жиналған.</p></div>
+    </div>
+
+    <h3>2026 жылғы негізгі мерзімдер (мысал)</h3>
+    <div class="table-wrap timeline">
+      <table>
+        <thead><tr><th>Күні</th><th>Оқиға</th><th>Дереккөз</th></tr></thead>
+        <tbody>
+          <tr><td>11 сәуір</td><td>Негізгі ҰБТ-ға өтінім қабылдау басталды</td><td><a href="#src2">[2]</a></td></tr>
+          <tr><td>10 мамыр – 10 шілде</td><td>Негізгі ҰБТ өтті</td><td><a href="#src3">[3]</a></td></tr>
+          <tr><td>13–20 шілде</td><td>Грант конкурсына құжат тапсыру (қосымша дереккөз бойынша)</td><td><a href="#src9">[9]</a></td></tr>
+          <tr><td>7 тамыз</td><td>Грант иегерлерінің тізімі жарияланды</td><td><a href="#src6">[6]</a></td></tr>
+          <tr><td>10 тамыз</td><td>Тамыздағы ҰБТ басталды</td><td><a href="#src6">[6]</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">2027 жылғы мерзімдер әлі өзгеруі мүмкін: ресми сайттан тексеріңіз.</p>
+
+    <h3>Құжаттар чек-листі</h3>
+    <p>Өзіңізге сәйкес санатты таңдаңыз, қажетті құжаттар тізімі шығады. Дайын құжаттарды белгілеңіз.</p>
+    <select id="quotaSel" class="quota-sel"></select>
+    <div class="progress"><div id="bar"></div></div>
+    <p id="progressText" class="note"></p>
+    <div id="checklist"></div>
+    <p id="quotaInfo" class="note"></p>
+
+    <h3>Ресми сілтемелер</h3>
+    <ul class="links">
+      <li><a href="https://www.gov.kz/memleket/entities/sci" target="_blank" rel="noopener">Ғылым және жоғары білім министрлігі (gov.kz)</a>: жаңалықтар, грант мерзімдері, ресми хабарландырулар</li>
+      <li><a href="https://app.testcenter.kz" target="_blank" rel="noopener">Ұлттық тестілеу орталығы (app.testcenter.kz)</a>: ҰБТ-ға өтінім беру</li>
+      <li><a href="https://egov.kz" target="_blank" rel="noopener">egov.kz</a>: грант конкурсына онлайн құжат беру, анықтамалар</li>
+      <li><a href="https://adilet.zan.kz" target="_blank" rel="noopener">Әділет (adilet.zan.kz)</a>: қабылдау қағидаларының ресми мәтіні</li>
+    </ul>
+
+    <section class="sources">
+      <h3>Дереккөздер</h3>
+      <ol>
+        <li id="src1"><a href="https://www.gov.kz/memleket/entities/sci/press/news/details/1259037?lang=ru" target="_blank" rel="noopener">МҒЖБМ (gov.kz): «Основное ЕНТ-2026 завершено», құжаттар және портал</a></li>
+        <li id="src2"><a href="https://www.gov.kz/memleket/entities/sci/press/news/details/1197627?lang=ru" target="_blank" rel="noopener">МҒЖБМ (gov.kz): «Прием заявлений на основное ЕНТ-2026 начнется 11 апреля»</a></li>
+        <li id="src3"><a href="https://www.gov.kz/memleket/entities/sci/press/news/details/1217215?lang=ru" target="_blank" rel="noopener">МҒЖБМ (gov.kz): «10 мая началось основное ЕНТ-2026»</a></li>
+        <li id="src4"><a href="https://www.zakon.kz/obshestvo/6522427-kazhdyy-sotyy-grant-komu-dostanutsya-mesta-po-spetsialnoy-kvote-v-kazakhstane.html" target="_blank" rel="noopener">Zakon.kz, 24.06.2026: МҒЖБМ баспасөз қызметі, жетім балаларға 1% квота</a></li>
+        <li id="src5"><a href="https://www.inform.kz/ru/kazahstanskie-abiturienti-nachali-podavat-zayavki-na-granti-50f37ce0" target="_blank" rel="noopener">Kazinform, 2026: грантқа өтінім беру тәртібі</a></li>
+        <li id="src6"><a href="https://www.zakon.kz/obshestvo/6527555-vtoroy-shans-postupit-v-vuz-v-kazakhstane-startovalo-avgustovskoe-ent.html" target="_blank" rel="noopener">Zakon.kz, 10.08.2026: тамыздағы ҰБТ және грант иегерлерінің тізімі</a></li>
+        <li id="src7"><a href="https://univision.kz/granty/granty-2025/1208-kvoty-i-neobhodimye-podtverzhdayushchie-dokumenty-dlya-podachi-zayavleniya-na-postuplenie.html" target="_blank" rel="noopener">Univision.kz: квоталар және растайтын құжаттар (2025 жылғы деректер)</a></li>
+        <li id="src8"><a href="https://www.caravan.kz/?p=19179406" target="_blank" rel="noopener">Caravan.kz: негізгі ҰБТ-ны екі рет тапсыру мүмкіндігі</a></li>
+        <li id="src9"><a href="https://postupi.kz/news/abiturientu/kak-i-kogda-podavat-dokumenty-na-grant" target="_blank" rel="noopener">Postupi.kz: грантқа құжат тапсыру мерзімі (ресми емес дереккөз)</a></li>
+      </ol>
+    </section>
+  </main>
+  <footer id="site-footer"></footer>
+  <script src="main.js"></script>
+  <script src="qadamdar.js"></script>
+</body>
+</html>
